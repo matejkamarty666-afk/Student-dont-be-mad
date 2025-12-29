@@ -1,0 +1,631 @@
+[
+  {
+    "id": "vocab-basic-1",
+    "group": "Vocabulary – Everyday & School",
+    "category": "Rodina",
+    "difficulty": 1,
+    "type": "mcq",
+    "question": "Jak se řekne „sestra“ anglicky?",
+    "options": ["sister", "aunt", "cousin", "niece"],
+    "answerIndex": 0,
+    "tags": ["vocabulary","family","A1-A2"]
+  },
+  {
+    "id": "vocab-basic-2",
+    "group": "Vocabulary – Everyday & School",
+    "category": "Škola",
+    "difficulty": 1,
+    "type": "boolean",
+    "question": "Slovo ‘rubber’ znamená v britské angličtině ‘guma (na mazání)’.",
+    "answer": true,
+    "tags": ["vocabulary","school","british"]
+  },
+  {
+    "id": "vocab-basic-3",
+    "group": "Vocabulary – Everyday & School",
+    "category": "Denní činnosti",
+    "difficulty": 1,
+    "type": "open",
+    "question": "Doplň sloveso: I ___ up at 7 a.m.",
+    "acceptedAnswers": ["get"],
+    "tags": ["vocabulary","routines"]
+  },
+  {
+    "id": "vocab-basic-4",
+    "group": "Vocabulary – Everyday & School",
+    "category": "Barvy",
+    "difficulty": 1,
+    "type": "mcq",
+    "question": "Která možnost je barva?",
+    "options": ["table", "green", "window", "pencil"],
+    "answerIndex": 1,
+    "tags": ["vocabulary","colors"]
+  },
+  {
+    "id": "vocab-basic-5",
+    "group": "Vocabulary – Everyday & School",
+    "category": "Čas",
+    "difficulty": 1,
+    "type": "open",
+    "question": "Napiš zkráceně: ‘7 hodin ráno’ (angl.).",
+    "acceptedAnswers": ["7 a.m.","7am","seven a.m.","seven am","seven in the morning","7 in the morning"],
+    "tags": ["vocabulary","time"]
+  },
+  {
+    "id": "vocab-basic-6",
+    "group": "Vocabulary – Everyday & School",
+    "category": "Třída",
+    "difficulty": 1,
+    "type": "boolean",
+    "question": "‘Desk’ znamená lavice/stůl do učebny.",
+    "answer": true,
+    "tags": ["vocabulary","school"]
+  },
+  {
+    "id": "vocab-basic-7",
+    "group": "Vocabulary – Everyday & School",
+    "category": "Zájmy",
+    "difficulty": 1,
+    "type": "mcq",
+    "question": "Které sloveso znamená ‘číst’?",
+    "options": ["ride", "read", "ready", "reed"],
+    "answerIndex": 1,
+    "tags": ["vocabulary","hobbies","false-friends"]
+  },
+  {
+    "id": "vocab-basic-8",
+    "group": "Vocabulary – Everyday & School",
+    "category": "Jídlo – základy",
+    "difficulty": 1,
+    "type": "open",
+    "question": "Přelož: ‘chléb’.",
+    "acceptedAnswers": ["bread"],
+    "tags": ["vocabulary","food"]
+  },
+  {
+    "id": "vocab-basic-9",
+    "group": "Vocabulary – Everyday & School",
+    "category": "Měsíce",
+    "difficulty": 1,
+    "type": "mcq",
+    "question": "Který měsíc následuje po ‘April’?",
+    "options": ["June", "March", "May", "July"],
+    "answerIndex": 2,
+    "tags": ["vocabulary","months"]
+  },
+  {
+    "id": "vocab-basic-10",
+    "group": "Vocabulary – Everyday & School",
+    "category": "Místo",
+    "difficulty": 1,
+    "type": "boolean",
+    "question": "‘Library’ znamená ‘knihovna’.",
+    "answer": true,
+    "tags": ["vocabulary","places"]
+  },
+
+  {
+    "id": "vocab-travel-1",
+    "group": "Vocabulary – Food & Travel",
+    "category": "Cestování",
+    "difficulty": 2,
+    "type": "boolean",
+    "question": "‘Return ticket’ je zpáteční jízdenka.",
+    "answer": true,
+    "tags": ["vocabulary","travel"]
+  },
+  {
+    "id": "vocab-travel-2",
+    "group": "Vocabulary – Food & Travel",
+    "category": "Letiště",
+    "difficulty": 2,
+    "type": "mcq",
+    "question": "Kde probíhá kontrola pasu?",
+    "options": ["baggage claim", "passport control", "boarding gate", "runway"],
+    "answerIndex": 1,
+    "tags": ["vocabulary","airport"]
+  },
+  {
+    "id": "vocab-travel-3",
+    "group": "Vocabulary – Food & Travel",
+    "category": "Ubytování",
+    "difficulty": 2,
+    "type": "open",
+    "question": "Doplň výraz: reception ___ (recepční pult).",
+    "acceptedAnswers": ["desk","counter"],
+    "tags": ["vocabulary","hotel"]
+  },
+  {
+    "id": "vocab-travel-4",
+    "group": "Vocabulary – Food & Travel",
+    "category": "Jídlo",
+    "difficulty": 2,
+    "type": "mcq",
+    "question": "‘Beef’ je:",
+    "options": ["vepřové", "jehněčí", "hovězí", "kuřecí"],
+    "answerIndex": 2,
+    "tags": ["vocabulary","food"]
+  },
+  {
+    "id": "vocab-travel-5",
+    "group": "Vocabulary – Food & Travel",
+    "category": "Restaurace",
+    "difficulty": 2,
+    "type": "boolean",
+    "question": "‘Bill’ v britské angličtině je totéž co ‘check’ v americké (účet).",
+    "answer": true,
+    "tags": ["vocabulary","restaurant","british","american"]
+  },
+  {
+    "id": "vocab-travel-6",
+    "group": "Vocabulary – Food & Travel",
+    "category": "Doprava",
+    "difficulty": 2,
+    "type": "open",
+    "question": "Přelož: ‘tramvaj’.",
+    "acceptedAnswers": ["tram","streetcar","tramway"],
+    "tags": ["vocabulary","transport"]
+  },
+  {
+    "id": "vocab-travel-7",
+    "group": "Vocabulary – Food & Travel",
+    "category": "Cestovní problémy",
+    "difficulty": 2,
+    "type": "mcq",
+    "question": "‘Lost luggage’ znamená:",
+    "options": ["zpožděný let", "ztracené zavazadlo", "přestup", "rušení letu"],
+    "answerIndex": 1,
+    "tags": ["vocabulary","travel"]
+  },
+  {
+    "id": "vocab-travel-8",
+    "group": "Vocabulary – Food & Travel",
+    "category": "Jídlo",
+    "difficulty": 2,
+    "type": "boolean",
+    "question": "‘Vegetarian’ nejí maso.",
+    "answer": true,
+    "tags": ["vocabulary","food","health"]
+  },
+  {
+    "id": "vocab-travel-9",
+    "group": "Vocabulary – Food & Travel",
+    "category": "Nakupování",
+    "difficulty": 2,
+    "type": "open",
+    "question": "Doplň frázi: ‘How much does it ___?’",
+    "acceptedAnswers": ["cost"],
+    "tags": ["vocabulary","shopping"]
+  },
+  {
+    "id": "vocab-travel-10",
+    "group": "Vocabulary – Food & Travel",
+    "category": "Ubytování",
+    "difficulty": 2,
+    "type": "mcq",
+    "question": "‘Single room’ je:",
+    "options": ["pokoj pro dva s oddělenými postelemi", "pokoj pro jednu osobu", "apartmán", "pokoj bez koupelny"],
+    "answerIndex": 1,
+    "tags": ["vocabulary","hotel"]
+  },
+
+  {
+    "id": "grammar-present-1",
+    "group": "Grammar – Present & Plurals",
+    "category": "Present Simple",
+    "difficulty": 3,
+    "type": "mcq",
+    "question": "Vyber správnou větu.",
+    "options": ["She go to school.", "She goes to school.", "She going to school.", "She is go to school."],
+    "answerIndex": 1,
+    "tags": ["grammar","present-simple"]
+  },
+  {
+    "id": "grammar-present-2",
+    "group": "Grammar – Present & Plurals",
+    "category": "Present Continuous",
+    "difficulty": 3,
+    "type": "open",
+    "question": "Doplň: They ___ (play) football now.",
+    "acceptedAnswers": ["are playing","'re playing"],
+    "tags": ["grammar","present-continuous"]
+  },
+  {
+    "id": "grammar-present-3",
+    "group": "Grammar – Present & Plurals",
+    "category": "Množné číslo",
+    "difficulty": 3,
+    "type": "boolean",
+    "question": "Množné číslo od ‘child’ je ‘childs’.",
+    "answer": false,
+    "tags": ["grammar","plurals"]
+  },
+  {
+    "id": "grammar-present-4",
+    "group": "Grammar – Present & Plurals",
+    "category": "Nepravidelná slovesa",
+    "difficulty": 3,
+    "type": "open",
+    "question": "Napiš 2. tvar (past simple) slovesa ‘go’.",
+    "acceptedAnswers": ["went"],
+    "tags": ["grammar","irregular-verbs"]
+  },
+  {
+    "id": "grammar-present-5",
+    "group": "Grammar – Present & Plurals",
+    "category": "Question forms",
+    "difficulty": 3,
+    "type": "mcq",
+    "question": "Doplň otázku: ___ you like pizza?",
+    "options": ["Do", "Are", "Have", "Did"],
+    "answerIndex": 0,
+    "tags": ["grammar","questions"]
+  },
+  {
+    "id": "grammar-present-6",
+    "group": "Grammar – Present & Plurals",
+    "category": "Adverbs of frequency",
+    "difficulty": 3,
+    "type": "boolean",
+    "question": "Příslovka ‘always’ obvykle stojí před významovým slovesem v Present Simple.",
+    "answer": true,
+    "tags": ["grammar","adverbs"]
+  },
+  {
+    "id": "grammar-present-7",
+    "group": "Grammar – Present & Plurals",
+    "category": "There is/are",
+    "difficulty": 3,
+    "type": "mcq",
+    "question": "Vyber správnou možnost: ___ two chairs in the room.",
+    "options": ["There is", "There are", "It is", "They are"],
+    "answerIndex": 1,
+    "tags": ["grammar","there-is-are"]
+  },
+  {
+    "id": "grammar-present-8",
+    "group": "Grammar – Present & Plurals",
+    "category": "Present Simple vs Continuous",
+    "difficulty": 3,
+    "type": "open",
+    "question": "Doplň: I ___ (not understand) you. Can you repeat?",
+    "acceptedAnswers": ["do not understand","don't understand"],
+    "tags": ["grammar","present-contrast"]
+  },
+  {
+    "id": "grammar-present-9",
+    "group": "Grammar – Present & Plurals",
+    "category": "Množné číslo",
+    "difficulty": 3,
+    "type": "mcq",
+    "question": "Správné množné číslo je:",
+    "options": ["informations", "advices", "pieces of advice", "equipments"],
+    "answerIndex": 2,
+    "tags": ["grammar","uncountable"]
+  },
+  {
+    "id": "grammar-present-10",
+    "group": "Grammar – Present & Plurals",
+    "category": "Nepravidelná slovesa",
+    "difficulty": 3,
+    "type": "open",
+    "question": "Napiš 3. tvar (past participle) slovesa ‘write’.",
+    "acceptedAnswers": ["written"],
+    "tags": ["grammar","irregular-verbs"]
+  },
+
+  {
+    "id": "grammar-past-1",
+    "group": "Grammar – Past, Modals & Comparison",
+    "category": "Past Simple",
+    "difficulty": 4,
+    "type": "mcq",
+    "question": "Vyber správnou možnost: We ___ (watch) a film yesterday.",
+    "options": ["watch", "watched", "were watch", "have watch"],
+    "answerIndex": 1,
+    "tags": ["grammar","past-simple"]
+  },
+  {
+    "id": "grammar-past-2",
+    "group": "Grammar – Past, Modals & Comparison",
+    "category": "Past Continuous",
+    "difficulty": 4,
+    "type": "open",
+    "question": "Doplň: He ___ (sleep) when I called.",
+    "acceptedAnswers": ["was sleeping","was asleep when i called"],
+    "tags": ["grammar","past-continuous"]
+  },
+  {
+    "id": "grammar-past-3",
+    "group": "Grammar – Past, Modals & Comparison",
+    "category": "Modals",
+    "difficulty": 4,
+    "type": "boolean",
+    "question": "‘Should’ vyjadřuje doporučení/povinnost slabšího typu.",
+    "answer": true,
+    "tags": ["grammar","modals"]
+  },
+  {
+    "id": "grammar-past-4",
+    "group": "Grammar – Past, Modals & Comparison",
+    "category": "Stupňování",
+    "difficulty": 4,
+    "type": "mcq",
+    "question": "Vyber správnou větu.",
+    "options": ["This book is interestinger.", "This book is more interesting.", "This book is most interesting than.", "This book is the more interesting."],
+    "answerIndex": 1,
+    "tags": ["grammar","comparison"]
+  },
+  {
+    "id": "grammar-past-5",
+    "group": "Grammar – Past, Modals & Comparison",
+    "category": "Past Simple – otázky",
+    "difficulty": 4,
+    "type": "open",
+    "question": "Doplň otázku: ___ you see her last week?",
+    "acceptedAnswers": ["did"],
+    "tags": ["grammar","past-simple","questions"]
+  },
+  {
+    "id": "grammar-past-6",
+    "group": "Grammar – Past, Modals & Comparison",
+    "category": "Used to",
+    "difficulty": 4,
+    "type": "boolean",
+    "question": "‘Used to’ často popisuje minulý zvyk, který už neplatí.",
+    "answer": true,
+    "tags": ["grammar","used-to"]
+  },
+  {
+    "id": "grammar-past-7",
+    "group": "Grammar – Past, Modals & Comparison",
+    "category": "Stupňování",
+    "difficulty": 4,
+    "type": "mcq",
+    "question": "Správná možnost: Mount Everest is the ___ mountain in the world.",
+    "options": ["higher", "more high", "highest", "most higher"],
+    "answerIndex": 2,
+    "tags": ["grammar","comparison","superlative"]
+  },
+  {
+    "id": "grammar-past-8",
+    "group": "Grammar – Past, Modals & Comparison",
+    "category": "Modals – povolení",
+    "difficulty": 4,
+    "type": "open",
+    "question": "Doplň vhodné sloveso: ___ I open the window? (zdvořilá žádost)",
+    "acceptedAnswers": ["may","could","can"],
+    "tags": ["grammar","modals","politeness"]
+  },
+  {
+    "id": "grammar-past-9",
+    "group": "Grammar – Past, Modals & Comparison",
+    "category": "Past Continuous vs Simple",
+    "difficulty": 4,
+    "type": "mcq",
+    "question": "When I ___ (walk) home, it ___ (start) to rain.",
+    "options": ["was walking / started", "walked / was starting", "was walking / was started", "walk / starts"],
+    "answerIndex": 0,
+    "tags": ["grammar","past-contrast"]
+  },
+  {
+    "id": "grammar-past-10",
+    "group": "Grammar – Past, Modals & Comparison",
+    "category": "Tag questions",
+    "difficulty": 4,
+    "type": "open",
+    "question": "Doplň tázací dovětek: She is from London, ___?",
+    "acceptedAnswers": ["isn't she","isnt she"],
+    "tags": ["grammar","tag-questions"]
+  },
+
+  {
+    "id": "grammar-advanced-1",
+    "group": "Grammar – Conditionals, Passive & Reported",
+    "category": "Conditionals",
+    "difficulty": 5,
+    "type": "mcq",
+    "question": "Která věta je 2nd conditional?",
+    "options": ["If you heat ice, it melts.", "If I were you, I would study more.", "If she arrives, we will start.", "If he had called, I would have answered."],
+    "answerIndex": 1,
+    "tags": ["grammar","conditionals"]
+  },
+  {
+    "id": "grammar-advanced-2",
+    "group": "Grammar – Conditionals, Passive & Reported",
+    "category": "Passive",
+    "difficulty": 5,
+    "type": "open",
+    "question": "Převeď do trpného rodu: They built the bridge in 1990. → The bridge ___ in 1990.",
+    "acceptedAnswers": ["was built in 1990","was built","The bridge was built in 1990"],
+    "tags": ["grammar","passive"]
+  },
+  {
+    "id": "grammar-advanced-3",
+    "group": "Grammar – Conditionals, Passive & Reported",
+    "category": "Reported speech",
+    "difficulty": 5,
+    "type": "mcq",
+    "question": "Vyber správnou nepřímou řeč: “I am tired,” she said.",
+    "options": ["She said she is tired.", "She said she was tired.", "She said she were tired.", "She said she tired."],
+    "answerIndex": 1,
+    "tags": ["grammar","reported-speech"]
+  },
+  {
+    "id": "grammar-advanced-4",
+    "group": "Grammar – Conditionals, Passive & Reported",
+    "category": "Conditionals – 1st",
+    "difficulty": 5,
+    "type": "open",
+    "question": "Doplň: If it ___ (rain), we ___ (stay) at home.",
+    "acceptedAnswers": ["rains, will stay","rains will stay","rains / will stay"],
+    "tags": ["grammar","conditionals"]
+  },
+  {
+    "id": "grammar-advanced-5",
+    "group": "Grammar – Conditionals, Passive & Reported",
+    "category": "Passive – Tenses",
+    "difficulty": 5,
+    "type": "boolean",
+    "question": "V přítomném čase prostém má pasivum tvar ‘am/is/are + past participle’.",
+    "answer": true,
+    "tags": ["grammar","passive"]
+  },
+  {
+    "id": "grammar-advanced-6",
+    "group": "Grammar – Conditionals, Passive & Reported",
+    "category": "Reported questions",
+    "difficulty": 5,
+    "type": "mcq",
+    "question": "Správná nepřímá otázka: “Where do you live?” he asked me.",
+    "options": ["He asked me where do I live.", "He asked me where I live.", "He asked me where I lived?", "He asked me where lived I."],
+    "answerIndex": 1,
+    "tags": ["grammar","reported-speech","questions"]
+  },
+  {
+    "id": "grammar-advanced-7",
+    "group": "Grammar – Conditionals, Passive & Reported",
+    "category": "Conditionals – 3rd",
+    "difficulty": 5,
+    "type": "open",
+    "question": "Doplň: If I ___ (know) about the party, I ___ (come).",
+    "acceptedAnswers": ["had known, would have come","had known would have come","had known / would have come"],
+    "tags": ["grammar","conditionals"]
+  },
+  {
+    "id": "grammar-advanced-8",
+    "group": "Grammar – Conditionals, Passive & Reported",
+    "category": "Causative have/get",
+    "difficulty": 5,
+    "type": "boolean",
+    "question": "Věta ‘I had my hair cut’ znamená, že mi je ostříhal někdo jiný.",
+    "answer": true,
+    "tags": ["grammar","causative"]
+  },
+  {
+    "id": "grammar-advanced-9",
+    "group": "Grammar – Conditionals, Passive & Reported",
+    "category": "Passive vs Active",
+    "difficulty": 5,
+    "type": "mcq",
+    "question": "Vyber aktivní variantu k: ‘The lights are turned off at 10 p.m.’",
+    "options": ["Someone turn off the lights at 10 p.m.", "Someone turns off the lights at 10 p.m.", "Someone is turned off the lights at 10 p.m.", "The lights turn off someone at 10 p.m."],
+    "answerIndex": 1,
+    "tags": ["grammar","passive","active"]
+  },
+  {
+    "id": "grammar-advanced-10",
+    "group": "Grammar – Conditionals, Passive & Reported",
+    "category": "Wish/If only",
+    "difficulty": 5,
+    "type": "open",
+    "question": "Doplň přání (současná lítost): I wish I ___ (be) taller.",
+    "acceptedAnswers": ["were","was"],
+    "tags": ["grammar","wish"]
+  },
+
+  {
+    "id": "culture-idioms-1",
+    "group": "Culture, Idioms & Complex",
+    "category": "UK – reálie",
+    "difficulty": 6,
+    "type": "mcq",
+    "question": "Hlavní město Skotska je:",
+    "options": ["Glasgow", "Edinburgh", "Aberdeen", "Inverness"],
+    "answerIndex": 1,
+    "tags": ["culture","UK"]
+  },
+  {
+    "id": "culture-idioms-2",
+    "group": "Culture, Idioms & Complex",
+    "category": "USA – reálie",
+    "difficulty": 6,
+    "type": "boolean",
+    "question": "Washington, D.C. je hlavní město USA.",
+    "answer": true,
+    "tags": ["culture","USA"]
+  },
+  {
+    "id": "culture-idioms-3",
+    "group": "Culture, Idioms & Complex",
+    "category": "Idiomy",
+    "difficulty": 6,
+    "type": "open",
+    "question": "Doplň idiom (význam ‘drž palce’): Keep your ___ for me.",
+    "acceptedAnswers": ["fingers crossed","fingers-crossed","fingers"],
+    "tags": ["idioms","phrases"]
+  },
+  {
+    "id": "culture-idioms-4",
+    "group": "Culture, Idioms & Complex",
+    "category": "Komplexní věta",
+    "difficulty": 6,
+    "type": "mcq",
+    "question": "Vyber správnou větu s vedlejší větou účelovou.",
+    "options": ["I study hard so that I can pass.", "I study hard because pass.", "I study hard for pass.", "I study hard to I pass."],
+    "answerIndex": 0,
+    "tags": ["grammar","complex-sentences","purpose"]
+  },
+  {
+    "id": "culture-idioms-5",
+    "group": "Culture, Idioms & Complex",
+    "category": "UK – symboly",
+    "difficulty": 6,
+    "type": "boolean",
+    "question": "Union Jack je název britské vlajky.",
+    "answer": true,
+    "tags": ["culture","UK","symbols"]
+  },
+  {
+    "id": "culture-idioms-6",
+    "group": "Culture, Idioms & Complex",
+    "category": "Phrasal verbs",
+    "difficulty": 6,
+    "type": "open",
+    "question": "Doplň frázové sloveso: Turn ___ the volume, please. (ztlumit)",
+    "acceptedAnswers": ["down"],
+    "tags": ["phrasal-verbs","vocabulary"]
+  },
+  {
+    "id": "culture-idioms-7",
+    "group": "Culture, Idioms & Complex",
+    "category": "USA – svátky",
+    "difficulty": 6,
+    "type": "mcq",
+    "question": "Thanksgiving Day se v USA slaví:",
+    "options": ["první čtvrtek v listopadu", "poslední čtvrtek v listopadu", "čtvrtý čtvrtek v listopadu", "třetí pátek v listopadu"],
+    "answerIndex": 2,
+    "tags": ["culture","USA","holidays"]
+  },
+  {
+    "id": "culture-idioms-8",
+    "group": "Culture, Idioms & Complex",
+    "category": "Komplexní struktury",
+    "difficulty": 6,
+    "type": "boolean",
+    "question": "Věta ‘Despite being tired, she finished the project’ správně používá gerundium po ‘despite’.",
+    "answer": true,
+    "tags": ["grammar","complex","linkers"]
+  },
+  {
+    "id": "culture-idioms-9",
+    "group": "Culture, Idioms & Complex",
+    "category": "Idiomy",
+    "difficulty": 6,
+    "type": "mcq",
+    "question": "Význam idiomu ‘once in a blue moon’ je:",
+    "options": ["velmi často", "občas", "velmi zřídka", "hned teď"],
+    "answerIndex": 2,
+    "tags": ["idioms","frequency"]
+  },
+  {
+    "id": "culture-idioms-10",
+    "group": "Culture, Idioms & Complex",
+    "category": "UK/USA – reálie",
+    "difficulty": 6,
+    "type": "open",
+    "question": "Napiš název jedné z komor britského parlamentu.",
+    "acceptedAnswers": ["house of commons","house of lords","commons","lords"],
+    "tags": ["culture","UK","political-system"]
+  }
+]

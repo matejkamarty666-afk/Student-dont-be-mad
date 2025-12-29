@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student don't be MAD</title>
+  <link rel="stylesheet" href="projekt_grafika.css" />
+</head>
+<body>
+  <main class="layout">
+    <!-- Hrací plocha -->
+    <section class="board-card">
+      <header class="card-head">
+        <h1>Student don't be MAD</h1>
+        <button id="restartBtn" class="btn ghost">Restart</button>
+      </header>
+      <div id="board" class="board" aria-label="Hrací pole"></div>
+      <footer class="progress">
+        <div class="legend">
+          <span class="p1dot"></span> Hráč 1
+          <span class="p2dot"></span> Hráč 2
+        </div>
+        <div id="turnInfo" class="turn">Na tahu: —</div>
+      </footer>
+    </section>
+
+    <!-- Kostka + ovládání -->
+    <section class="dice-card">
+      <h2>Kostka</h2>
+      <div id="dice" class="dice" aria-live="polite">–</div>
+      <button id="rollBtn" class="btn primary">Hodit kostkou</button>
+      <p class="hint">Hod = <strong>1–6</strong> (počet kroků i <strong>obtížnost</strong> otázky).</p>
+      <div class="scores">
+        <div><strong>Hráč 1:</strong> <span id="score1">0</span> b.</div>
+        <div><strong>Hráč 2:</strong> <span id="score2">0</span> b.</div>
+      </div>
+    </section>
+
+    <!-- Pravidla -->
+    <section class="rules-card">
+      <h2>Pravidla</h2>
+      <ol>
+        <li>Hráči se střídají. Klikni na <em>Hodit kostkou</em>.</li>
+        <li>Padlé číslo = kroky vpřed a zároveň <strong>obtížnost</strong> otázky (1 nejlehčí, 6 nejtěžší).</li>
+        <li>Na cílovém políčku zodpověz otázku (výběr, ANO/NE, nebo otevřená).</li>
+        <li>Za správně: body = 10 × obtížnost. Špatně:-10 bodů.</li>
+        <li>Vyhrává ten, kdo první dojde na konec dráhy.</li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- Modální okno s otázkou -->
+  <dialog id="questionModal" class="modal">
+    <form method="dialog" id="questionForm" class="q-form">
+      <div class="q-head">
+        <h3 id="qTitle">Otázka</h3>
+        <button class="btn ghost small" value="cancel" aria-label="Zavřít">✕</button>
+      </div>
+
+      <div class="q-meta">
+        <span id="qCategory" class="chip">Téma</span>
+        <span id="qDifficulty" class="chip">Obtížnost</span>
+        <span id="qType" class="chip">Typ</span>
+      </div>
+
+      <p id="qText" class="q-text"></p>
+
+      <!-- dynamický obsah odpovědi -->
+      <div id="qAnswerArea"></div>
+
+      <menu class="q-actions">
+        <button class="btn" value="cancel">Zpět</button>
+        <button class="btn primary" id="submitAnswerBtn" value="default">Potvrdit</button>
+      </menu>
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <!-- Koncové hlášení -->
+  <dialog id="endModal" class="modal">
+    <div class="end-wrap">
+      <h3>Konec hry</h3>
+      <p id="endMessage"></p>
+      <button class="btn primary" id="endRestartBtn">Hrát znovu</button>
+    </div>
+  </dialog>
+
+  <script src="projekt_logika.js" defer></script>
+</body>
+</html>
